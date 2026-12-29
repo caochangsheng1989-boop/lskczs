@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="历史实验室的课程资源目录，收录互动地图与历史课堂探究资源。">
+  <title>历史实验室 · 课程资源</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="catalog.js" defer></script>
+  <script src="portal.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="./">历史实验室</a>
+      <nav aria-label="主导航"><a href="#resources">浏览目录 <span aria-hidden="true">↓</span></a></nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="intro">
+      <h1>历史课程资源</h1>
+      <p>从地图、史料和人物出发，带着问题走进历史课堂。</p>
+    </section>
+    <section id="resources" aria-labelledby="resources-title">
+      <h2 id="resources-title">资源目录</h2>
+      <div class="filters">
+        <label>搜索课程<input id="search" type="search" placeholder="试试「二战」或「中途岛」"></label>
+        <label>历史时期<select id="period"><option value="">全部时期</option></select></label>
+        <label>资源类型<select id="type"><option value="">全部类型</option></select></label>
+      </div>
+      <p id="count" role="status"></p>
+      <ul id="catalog" class="catalog"></ul>
+      <noscript><p>启用 JavaScript 可筛选目录。<a href="../">打开第二次世界大战互动地图</a></p></noscript>
+    </section>
+  </main>
+  <footer class="wrap site-footer">历史实验室</footer>
+  <template id="resource-card">
+    <li class="card">
+      <a class="cover" tabindex="-1" aria-hidden="true"><img alt="" loading="lazy"></a>
+      <div class="card-content">
+        <p class="category"></p>
+        <h3><a class="resource-link"></a></h3>
+        <p class="summary"></p>
+        <p class="credit"></p>
+        <a class="open">打开资源 <span aria-hidden="true">↗</span></a>
+      </div>
+    </li>
+  </template>
+</body>
+</html>
