@@ -1,23 +1,25 @@
-# lskczs
+# 历史实验室 · 第二次世界大战
 
-一个无需安装依赖的静态 Hello World 网页。
+**[打开互动地图（V7）](https://caochangsheng1989-boop.github.io/lskczs/)** ｜ 课程设计 · 余荔
 
-## 获取仓库
+为什么苏军的两支箭头在斯大林格勒以西会合？从珍珠港到中途岛，太平洋战场的主动权如何转移？
+
+这节课用动态箭头呈现部队的行动路线。你可以在中国、欧洲和太平洋战场之间切换，结合地图、人物故事与史料，解释战局变化的原因。
+
+## 用地图做一次课堂探究
+
+1. 打开「时间目录」，选取斯大林格勒战役，找出德军补给线通往的方向。
+2. 打开「双图对照」，选择「两翼合围」，比较两幅图中苏军的位置。
+3. 用「圈画」标出两翼会合的位置，试着说明这次合围怎样影响了德军的补给和撤退。
+
+## 本地使用
+
+下载 [课程网页](docs/index.html) 后可直接用浏览器打开。访问外部史料链接需要联网。
+
+也可以在仓库根目录运行以下命令，再访问 `http://127.0.0.1:8000/`。
 
 ```bash
-git clone https://github.com/caochangsheng1989-boop/lskczs.git
-cd lskczs
-git status
+python3 -m http.server 8000 --bind 127.0.0.1 --directory docs
 ```
 
-在已检出仓库的 Codex 云环境中，可直接进入 `/workspace/lskczs` 运行以下命令。
-
-## 启动网页
-
-在仓库根目录使用 Python 3 启动开发服务器。
-
-```bash
-python3 -m http.server 8000 --bind 127.0.0.1 --directory public
-```
-
-在运行服务的机器上访问 http://127.0.0.1:8000/ 即可看到 Hello World!。按 Ctrl+C 停止服务。
+课程源文件位于 `docs/index.html`。GitHub Pages 从 `gh-pages` 分支根目录发布。
