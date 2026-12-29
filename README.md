@@ -1,6 +1,6 @@
 # lskczs
 
-项目处于初始化阶段，目前仅包含此说明文档，无需安装依赖或启动服务。
+一个无需安装依赖的静态 Hello World 网页。
 
 ## 获取仓库
 
@@ -10,4 +10,14 @@ cd lskczs
 git status
 ```
 
-在已检出仓库的 Codex 云环境中，可直接进入 `/workspace/lskczs` 查看或编辑文档。
+在已检出仓库的 Codex 云环境中，可直接进入 `/workspace/lskczs` 运行以下命令。
+
+## 启动网页
+
+在仓库根目录使用 Python 3 启动开发服务器。
+
+```bash
+python3 -m http.server 8000 --bind 127.0.0.1 --directory public
+```
+
+在运行服务的机器上访问 http://127.0.0.1:8000/ 即可看到 Hello World!。按 Ctrl+C 停止服务。
