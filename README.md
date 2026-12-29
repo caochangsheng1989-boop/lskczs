@@ -23,3 +23,10 @@ python3 -m http.server 8000 --bind 127.0.0.1 --directory docs
 ```
 
 课程源文件位于 `docs/index.html`。GitHub Pages 从 `gh-pages` 分支根目录发布。
+
+## 课程资源门户
+[打开历史课程资源门户](https://caochangsheng1989-boop.github.io/lskczs/portal/)
+
+启动上面的本地服务后，访问 `/portal/` 浏览课程目录。目录支持关键词搜索，并可按历史时期和资源类型筛选。
+
+新增资源时，将课程文件放在 `docs/` 下自己的子目录中，并在 `docs/portal/catalog.js` 的列表里加入一项。填写标题（`title`）、时期（`period`）、类型（`type`）、简介（`summary`）和链接（`url`）。可选字段包括署名（`credit`）、搜索关键词（`keywords`）和封面（`cover`）。相对链接以 `docs/portal/` 为起点，目录会自动生成筛选选项。
